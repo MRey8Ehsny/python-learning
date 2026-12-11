@@ -206,3 +206,16 @@ print(scores)
 task = ["riazi" , "farsi" , "moadelat" , "gosaste"]
 for index in range(len(task)):
     print(index + 1 , "_" , task[index])
+    
+#function
+def can_access(age, has_ticket, is_blocked) :
+    return age >= 18 and has_ticket and is_blocked
+allowed = can_access(20, True, False)
+print("Access:", allowed)
+print(can_access(16, True, False))
+
+#sum odd
+totall = 0
+for number  in range (2, 9, 2):
+    totall = total + number
+print(totall)
