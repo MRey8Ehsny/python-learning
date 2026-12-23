@@ -219,3 +219,15 @@ totall = 0
 for number  in range (2, 9, 2):
     totall = total + number
 print(totall)
+
+##section4
+#از لیست نمرها گزارش بنویس
+scores = [12, 19, 14, 20, 17]
+scores.append(10)
+print("3 excercises last:", scores[-3:])
+print("3 scores superior: ",sorted(scores, reverse=True)[:3])
+print("2-4 excersises: ",scores[1:4])
+print(scores[2:4])
+print(scores[::2])
+scores.sort()
+print(scores)
